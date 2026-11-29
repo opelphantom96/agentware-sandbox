@@ -1,0 +1,1 @@
+{"description":"Sandbox repo for live PR Sentinel demos (Agentware 2026)","license":"MIT","name":"agentware-sandbox","private":true,"scripts":{"test":"node --test"},"version":"0.1.0"}
